@@ -44,9 +44,24 @@
 
 <br>
 
+### 🧰 Projects
+
+| Project | What it does |
+|---|---|
+| [jarvis](https://github.com/westrox1337/jarvis) | Turkish voice assistant for Windows: wake word, Gemini tool calling, WhatsApp/Gmail/file automation with confirmation before risky actions |
+| [tr-sayi-yazi](https://github.com/westrox1337/tr-sayi-yazi) | Numbers and money amounts to Turkish words for invoices and cheques · [live demo](https://westrox1337.github.io/tr-sayi-yazi/) |
+| [tr-kimlik](https://github.com/westrox1337/tr-kimlik) | Validates Turkish ID numbers (TCKN), tax numbers (VKN) and TR IBANs |
+| [tr-is-gunu](https://github.com/westrox1337/tr-is-gunu) | Business-day calculator that knows Turkish public and religious holidays |
+| [tr-metin](https://github.com/westrox1337/tr-metin) | Correct Turkish upper/lower case (ı/İ), slugs and alphabetical sorting |
+| [doviz-cli](https://github.com/westrox1337/doviz-cli) | Exchange rates and conversion from the terminal using Central Bank (TCMB) data |
+| [klasor-duzenle](https://github.com/westrox1337/klasor-duzenle) | Sorts messy folders by file type with preview and undo |
+| [frc-drivetrain-core](https://github.com/westrox1337/frc-drivetrain-core) | FRC WPILib Java drivetrain baseline |
+
+<br>
+
 <div align="center">
   📫 <b>Connect with me:</b><br><br>
-  <a href="https://www.linkedin.com/in/ahmet-melik-utlu-3107a5440"/>
+  <a href="https://www.linkedin.com/in/ahmet-melik-utlu-3107a5440">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://instagram.com/Ahmwet.sql">

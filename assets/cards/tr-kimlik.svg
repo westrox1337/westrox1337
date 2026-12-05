@@ -1,22 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="576" height="180" viewBox="0 0 576 180" role="img" aria-label="tr-kimlik: Validates TCKN, VKN and TR IBAN. Cross-checked against python-stdnum on 600,000 numbers.">
-<title>tr-kimlik: Validates TCKN, VKN and TR IBAN. Cross-checked against python-stdnum on 600,000 numbers.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="180" viewBox="0 0 576 180" role="img" aria-label="tr-kimlik: Validates TCKN, VKN and TR IBAN. Cross-checked on 600,000 numbers.">
+<title>tr-kimlik: Validates TCKN, VKN and TR IBAN. Cross-checked on 600,000 numbers.</title>
 <style>
 .s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
 
-.dot { animation: dot 1.8s ease-in-out infinite; }
-@keyframes dot { 50% { opacity: .25; } }
-.edge { stroke-dasharray: 90 1400; animation: edge 7s linear infinite; }
-@keyframes edge { to { stroke-dashoffset: -1490; } }
+@media (max-width: 300px) { .detail { display: none; } .name { transform: scale(2.4); transform-origin: 28px 0; } }
 
-@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .up, .r0 { opacity: 1 !important; } }
 </style>
 
 <rect x=".5" y=".5" width="575" height="179" rx="14" fill="#0B1118" stroke="#1C2733"/>
-<rect class="edge" x=".5" y=".5" width="575" height="179" rx="14" fill="none" stroke="#4FD1FF" stroke-opacity=".7"/>
-<text class="s" x="28" y="44" font-size="22" font-weight="700" fill="#E8EEF4">tr-kimlik</text>
-<circle class="dot" cx="492.4" cy="36" r="4" fill="#4FD1FF"/><text class="m" x="548" y="41" font-size="12" letter-spacing="2" text-anchor="end" fill="#4FD1FF">LIVE</text>
-<text class="s" x="28" y="84" font-size="15" fill="#8A9BAD">Validates TCKN, VKN and TR IBAN. Cross-checked</text>
-<text class="s" x="28" y="106" font-size="15" fill="#8A9BAD">against python-stdnum on 600,000 numbers.</text>
-<rect x="28" y="132" width="64" height="24" rx="12" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="60" y="148" font-size="12" text-anchor="middle" fill="#8A9BAD">Python</text><rect x="99.6" y="132" width="94" height="24" rx="12" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="147" y="148" font-size="12" text-anchor="middle" fill="#8A9BAD">JavaScript</text>
+<text class="s name" x="28" y="46" font-size="26" font-weight="700" fill="#E8EEF4">tr-kimlik</text>
+<g class="detail">
+<circle cx="497" cy="38" r="4" fill="#4FD1FF"/>
+<text class="m" x="548" y="43" font-size="13" letter-spacing="2" text-anchor="end" fill="#4FD1FF">LIVE</text>
+<text class="s" x="28" y="88" font-size="18" fill="#8A9BAD">Validates TCKN, VKN and TR IBAN.</text>
+<text class="s" x="28" y="114" font-size="18" fill="#8A9BAD">Cross-checked on 600,000 numbers.</text>
+<rect x="28" y="134" width="67" height="26" rx="13" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="61" y="151" font-size="13" text-anchor="middle" fill="#8A9BAD">Python</text><rect x="103" y="134" width="98" height="26" rx="13" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="152" y="151" font-size="13" text-anchor="middle" fill="#8A9BAD">JavaScript</text>
+</g>
 
 </svg>

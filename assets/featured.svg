@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="jarvis: A Turkish voice assistant for Windows. Wake word, Gemini tool calling, WhatsApp, Gmail and file automation.">
+<title>jarvis: A Turkish voice assistant for Windows. Wake word, Gemini tool calling, WhatsApp, Gmail and file automation.</title>
+<style>
+.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.bar { transform-box: fill-box; transform-origin: center; animation: talk 1s ease-in-out infinite alternate; }
+@keyframes talk { from { transform: scaleY(.25); opacity: .45; } to { transform: scaleY(1); opacity: 1; } }
+@media (max-width: 600px) { .viz, .more { display: none; }
+  .txt { transform: scale(1.6); transform-origin: 56px 30px; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .up, .r0 { opacity: 1 !important; } }
+</style>
+
+<defs><clipPath id="c"><rect width="1200" height="240" rx="18"/></clipPath>
+<radialGradient id="glow" cx="78%" cy="50%" r="40%">
+  <stop offset="0" stop-color="#4FD1FF" stop-opacity=".14"/><stop offset="1" stop-color="#4FD1FF" stop-opacity="0"/>
+</radialGradient></defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="240" fill="#0B1118"/>
+  <rect width="1200" height="240" fill="url(#glow)"/>
+  <rect x="0" y="0" width="6" height="240" fill="#FF6B4A"/>
+  <g class="txt">
+    <text class="m" x="56" y="60" font-size="14" letter-spacing="3" fill="#FF6B4A">FEATURED PROJECT</text>
+    <text class="s" x="54" y="112" font-size="48" font-weight="700" fill="#E8EEF4" letter-spacing="-.5">jarvis</text>
+    <text class="s" x="56" y="150" font-size="21" fill="#E8EEF4">A Turkish voice assistant for Windows.</text>
+    <g class="more">
+      <text class="s" x="56" y="180" font-size="16" fill="#8A9BAD">Wake word, Gemini tool calling, WhatsApp, Gmail and file automation.</text>
+      <rect x="56" y="196" width="67" height="26" rx="13" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="89" y="213" font-size="13" text-anchor="middle" fill="#8A9BAD">Python</text><rect x="131" y="196" width="67" height="26" rx="13" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="164" y="213" font-size="13" text-anchor="middle" fill="#8A9BAD">Gemini</text><rect x="206" y="196" width="98" height="26" rx="13" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="255" y="213" font-size="13" text-anchor="middle" fill="#8A9BAD">Playwright</text>
+    </g>
+  </g>
+  <g class="viz">
+    <rect class="bar" x="700" y="105.8" width="6" height="28.5" rx="3" fill="#4FD1FF" style="animation-duration:0.90s;animation-delay:-0.0s"/><rect class="bar" x="713" y="108.6" width="6" height="22.8" rx="3" fill="#4FD1FF" style="animation-duration:1.50s;animation-delay:-0.3s"/><rect class="bar" x="726" y="108.3" width="6" height="23.4" rx="3" fill="#4FD1FF" style="animation-duration:1.26s;animation-delay:-0.6s"/><rect class="bar" x="739" y="103.6" width="6" height="32.8" rx="3" fill="#4FD1FF" style="animation-duration:1.02s;animation-delay:-0.9s"/><rect class="bar" x="752" y="109.4" width="6" height="21.3" rx="3" fill="#4FD1FF" style="animation-duration:1.62s;animation-delay:-0.2s"/><rect class="bar" x="765" y="105.7" width="6" height="28.6" rx="3" fill="#4FD1FF" style="animation-duration:1.38s;animation-delay:-0.5s"/><rect class="bar" x="778" y="103.3" width="6" height="33.3" rx="3" fill="#4FD1FF" style="animation-duration:1.14s;animation-delay:-0.8s"/><rect class="bar" x="791" y="111.0" width="6" height="18.0" rx="3" fill="#4FD1FF" style="animation-duration:0.90s;animation-delay:-0.1s"/><rect class="bar" x="804" y="102.2" width="6" height="35.6" rx="3" fill="#4FD1FF" style="animation-duration:1.50s;animation-delay:-0.4s"/><rect class="bar" x="817" y="104.0" width="6" height="32.1" rx="3" fill="#4FD1FF" style="animation-duration:1.26s;animation-delay:-0.7s"/><rect class="bar" x="830" y="108.5" width="6" height="23.0" rx="3" fill="#4FD1FF" style="animation-duration:1.02s;animation-delay:-0.0s"/><rect class="bar" x="843" y="97.8" width="6" height="44.4" rx="3" fill="#4FD1FF" style="animation-duration:1.62s;animation-delay:-0.3s"/><rect class="bar" x="856" y="105.4" width="6" height="29.1" rx="3" fill="#4FD1FF" style="animation-duration:1.38s;animation-delay:-0.6s"/><rect class="bar" x="869" y="105.2" width="6" height="29.7" rx="3" fill="#4FD1FF" style="animation-duration:1.14s;animation-delay:-0.9s"/><rect class="bar" x="882" y="95.7" width="6" height="48.7" rx="3" fill="#4FD1FF" style="animation-duration:0.90s;animation-delay:-0.2s"/><rect class="bar" x="895" y="107.8" width="6" height="24.4" rx="3" fill="#4FD1FF" style="animation-duration:1.50s;animation-delay:-0.5s"/><rect class="bar" x="908" y="100.9" width="6" height="38.1" rx="3" fill="#4FD1FF" style="animation-duration:1.26s;animation-delay:-0.8s"/><rect class="bar" x="921" y="97.0" width="6" height="46.0" rx="3" fill="#4FD1FF" style="animation-duration:1.02s;animation-delay:-0.1s"/><rect class="bar" x="934" y="111.0" width="6" height="18.0" rx="3" fill="#4FD1FF" style="animation-duration:1.62s;animation-delay:-0.4s"/><rect class="bar" x="947" y="98.2" width="6" height="43.7" rx="3" fill="#4FD1FF" style="animation-duration:1.38s;animation-delay:-0.7s"/><rect class="bar" x="960" y="101.8" width="6" height="36.4" rx="3" fill="#4FD1FF" style="animation-duration:1.14s;animation-delay:-0.0s"/><rect class="bar" x="973" y="108.1" width="6" height="23.8" rx="3" fill="#4FD1FF" style="animation-duration:0.90s;animation-delay:-0.3s"/><rect class="bar" x="986" y="97.1" width="6" height="45.8" rx="3" fill="#4FD1FF" style="animation-duration:1.50s;animation-delay:-0.6s"/><rect class="bar" x="999" y="105.7" width="6" height="28.5" rx="3" fill="#4FD1FF" style="animation-duration:1.26s;animation-delay:-0.9s"/><rect class="bar" x="1012" y="106.0" width="6" height="28.0" rx="3" fill="#4FD1FF" style="animation-duration:1.02s;animation-delay:-0.2s"/><rect class="bar" x="1025" y="99.3" width="6" height="41.5" rx="3" fill="#4FD1FF" style="animation-duration:1.62s;animation-delay:-0.5s"/><rect class="bar" x="1038" y="108.8" width="6" height="22.4" rx="3" fill="#4FD1FF" style="animation-duration:1.38s;animation-delay:-0.8s"/><rect class="bar" x="1051" y="104.8" width="6" height="30.4" rx="3" fill="#4FD1FF" style="animation-duration:1.14s;animation-delay:-0.1s"/><rect class="bar" x="1064" y="103.3" width="6" height="33.3" rx="3" fill="#4FD1FF" style="animation-duration:0.90s;animation-delay:-0.4s"/><rect class="bar" x="1077" y="111.0" width="6" height="18.0" rx="3" fill="#4FD1FF" style="animation-duration:1.50s;animation-delay:-0.7s"/><rect class="bar" x="1090" y="104.5" width="6" height="31.0" rx="3" fill="#4FD1FF" style="animation-duration:1.26s;animation-delay:-0.0s"/><rect class="bar" x="1103" y="106.6" width="6" height="26.9" rx="3" fill="#4FD1FF" style="animation-duration:1.02s;animation-delay:-0.3s"/><rect class="bar" x="1116" y="109.7" width="6" height="20.7" rx="3" fill="#4FD1FF" style="animation-duration:1.62s;animation-delay:-0.6s"/><rect class="bar" x="1129" y="105.0" width="6" height="29.9" rx="3" fill="#4FD1FF" style="animation-duration:1.38s;animation-delay:-0.9s"/>
+    <text class="m" x="917" y="204" font-size="13" letter-spacing="2" text-anchor="middle" fill="#8A9BAD">WAKE WORD: “JARVIS”</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="1199" height="239" rx="18" fill="none" stroke="#1C2733"/>
+
+</svg>

@@ -3,14 +3,11 @@
 <style>
 .s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
 
-.run { stroke-dasharray: 40 900; animation: run 5s linear infinite; }
-@keyframes run { to { stroke-dashoffset: -940; } }
-
-@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .up, .r0 { opacity: 1 !important; } }
 </style>
 
 <line x1="0" y1="30" x2="1200" y2="30" stroke="#1C2733"/>
-<line class="run" x1="0" y1="30" x2="1200" y2="30" stroke="#4FD1FF" stroke-width="2"/>
+<line x1="447.5" y1="30" x2="752.5" y2="30" stroke="#4FD1FF" stroke-opacity=".5"/>
 <rect x="543.5" y="14" width="113" height="32" rx="16" fill="#070B10" stroke="#1C2733"/>
 <text class="m" x="600" y="35" font-size="14" letter-spacing="3" text-anchor="middle" fill="#4FD1FF">STACK</text>
 

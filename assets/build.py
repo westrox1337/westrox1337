@@ -10,7 +10,8 @@ OUT = Path(__file__).resolve().parent
 BG, PANEL, LINE, TEXT, MUTED, ACCENT, WARN = "#070B10", "#0B1118", "#1C2733", "#E8EEF4", "#8A9BAD", "#4FD1FF", "#FF6B4A"
 SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
 MONO = "ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace"
-CALM = "@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }"
+CALM = ("@media (prefers-reduced-motion: reduce) { * { animation: none !important; } "
+        ".up, .r0 { opacity: 1 !important; } }")
 
 
 def svg(w: int, h: int, body: str, css: str, label: str) -> str:
@@ -34,8 +35,6 @@ def header() -> str:
     ticks = "".join(f'<line x1="0" y1="-168" x2="0" y2="-158" stroke="{ACCENT}" stroke-opacity=".5" '
                     f'transform="rotate({a})"/>' for a in range(0, 360, 15))
     css = f"""
-.grid {{ animation: drift 14s linear infinite; }}
-@keyframes drift {{ to {{ transform: translate(-48px, -48px); }} }}
 .up {{ opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }}
 .d1 {{ animation-delay: .15s; }} .d2 {{ animation-delay: .35s; }} .d3 {{ animation-delay: .55s; }} .d4 {{ animation-delay: .8s; }}
 @keyframes up {{ from {{ opacity: 0; transform: translateY(14px); }} to {{ opacity: 1; transform: none; }} }}
@@ -47,11 +46,11 @@ def header() -> str:
 .spin1 {{ animation: spin 40s linear infinite; }} .spin2 {{ animation: spin 18s linear infinite reverse; }}
 .spin3 {{ animation: spin 60s linear infinite; }} .spin4 {{ animation: spin 9s linear infinite; }}
 @keyframes spin {{ to {{ transform: rotate(360deg); }} }}
-.core {{ animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }}
-@keyframes pulse {{ 50% {{ opacity: .55; transform: scale(.82); }} }}
 .sweep {{ animation: spin 6s linear infinite; }}
 .cursor {{ animation: blink 1s steps(1) infinite; }}
 @keyframes blink {{ 50% {{ opacity: 0; }} }}
+@media (max-width: 600px) {{ .hud, .line, .cursor {{ display: none; }}
+  .txt {{ transform: scale(1.6); transform-origin: 60px 70px; }} }}
 """
     body = f"""
 <defs>
@@ -68,20 +67,20 @@ def header() -> str:
 </defs>
 <g clip-path="url(#c)">
   <rect width="1200" height="380" fill="{BG}"/>
-  <rect class="grid" width="1300" height="480" fill="url(#g)"/>
+  <rect width="1300" height="480" fill="url(#g)"/>
   <rect width="1200" height="380" fill="url(#glow)"/>
-  <g transform="translate(930 190)">
+  <g class="hud" transform="translate(930 190)">
     {ticks}{rings}
     <g class="sweep"><circle r="150" fill="none"/>
       <path d="M0 0 L0 -150 A150 150 0 0 1 106 -106 Z" fill="url(#beam)" opacity=".5"/></g>
-    <circle class="core" cx="0" cy="0" r="16" fill="{ACCENT}"/>
+    <circle cx="0" cy="0" r="16" fill="{ACCENT}"/>
     <circle cx="0" cy="0" r="7" fill="#fff"/>
   </g>
-  <text class="m up" x="64" y="92" font-size="15" letter-spacing="3" fill="{ACCENT}">WESTROX1337 · ISTANBUL, TR</text>
+  <g class="txt"><text class="m up" x="64" y="92" font-size="15" letter-spacing="3" fill="{ACCENT}">WESTROX1337 · ISTANBUL, TR</text>
   <text class="s up d1" x="60" y="168" font-size="72" font-weight="700" fill="{TEXT}" letter-spacing="-1.5">Ahmet Melik</text>
   <text class="s up d2" x="64" y="224" font-size="28" font-weight="600" fill="{TEXT}">Co-Founder &amp; CTO
     <tspan fill="{ACCENT}">@ OpWork</tspan></text>
-  <g class="up d3">{rotating}</g>
+  <g class="up d3 line">{rotating}</g></g>
   <rect class="cursor" x="64" y="322" width="11" height="3" fill="{ACCENT}"/>
 </g>
 <rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="{LINE}"/>
@@ -110,8 +109,8 @@ def opwork() -> str:
 @keyframes scan {{ from {{ transform: translateX(0); }} to {{ transform: translateX(380px); }} }}
 .tag {{ animation: tag 4.5s infinite; }}
 @keyframes tag {{ 0%, 34% {{ opacity: 0; }} 40%, 92% {{ opacity: 1; }} 100% {{ opacity: 0; }} }}
-.arrow {{ animation: nudge 1.6s ease-in-out infinite; }}
-@keyframes nudge {{ 50% {{ transform: translateX(6px); }} }}
+@media (max-width: 600px) {{ .viz, .more {{ display: none; }}
+  .txt {{ transform: scale(1.6); transform-origin: 56px 30px; }} }}
 """
     body = f"""
 <defs><clipPath id="c"><rect width="1200" height="260" rx="18"/></clipPath>
@@ -120,92 +119,120 @@ def opwork() -> str:
 <g clip-path="url(#c)">
   <rect width="1200" height="260" fill="{PANEL}"/>
   <rect x="0" y="0" width="6" height="260" fill="{ACCENT}"/>
-  <text class="m" x="56" y="62" font-size="14" letter-spacing="3" fill="{ACCENT}">CO-FOUNDER &amp; CTO</text>
+  <g class="txt"><text class="m" x="56" y="62" font-size="14" letter-spacing="3" fill="{ACCENT}">CO-FOUNDER &amp; CTO</text>
   <text class="s" x="54" y="112" font-size="44" font-weight="700" fill="{TEXT}" letter-spacing="-.5">OpWork</text>
   <text class="s" x="56" y="152" font-size="21" fill="{TEXT}">Catch regressions before they ship.</text>
-  <text class="s" x="56" y="184" font-size="15" fill="{MUTED}">TraceX runs the same checks on a baseline and a candidate build,</text>
+  <g class="more"><text class="s" x="56" y="184" font-size="15" fill="{MUTED}">TraceX runs the same checks on a baseline and a candidate build,</text>
   <text class="s" x="56" y="205" font-size="15" fill="{MUTED}">lists every regression and lets AI explain it from saved evidence.</text>
-  <text class="m" x="56" y="236" font-size="15" fill="{ACCENT}">opwork.com.tr <tspan class="arrow">→</tspan></text>
-  {''.join(cells)}
+  <text class="m" x="56" y="236" font-size="15" fill="{ACCENT}">opwork.com.tr →</text></g></g>
+  <g class="viz">{''.join(cells)}
   <rect class="scan" x="{xs - 60}" y="70" width="60" height="132" fill="url(#sc)"/>
   <g class="tag"><rect x="{xs + 6 * 42 - 34}" y="208" width="100" height="26" rx="13" fill="{WARN}" fill-opacity=".15"
      stroke="{WARN}"/><text class="m" x="{xs + 6 * 42 + 16}" y="226" font-size="12" text-anchor="middle"
-     fill="{WARN}">regression</text></g>
+     fill="{WARN}">regression</text></g></g>
 </g>
 <rect x=".5" y=".5" width="1199" height="259" rx="18" fill="none" stroke="{LINE}"/>
 """
     return svg(1200, 260, body, css, "OpWork: Co-Founder and CTO. Catch regressions before they ship. opwork.com.tr")
 
 
+FEATURED = ("jarvis", "A Turkish voice assistant for Windows.",
+            "Wake word, Gemini tool calling, WhatsApp, Gmail and file automation.", ["Python", "Gemini", "Playwright"])
+
 CARDS = [
-    ("jarvis", "Turkish voice assistant for Windows. Wake word, Gemini tool", "calling, WhatsApp, Gmail and file automation.",
-     ["Python", "Gemini", "Playwright"], "FEATURED"),
-    ("tr-sayi-yazi", "Numbers and money to Turkish words for invoices", "and cheques. Python and JS stay in sync.",
-     ["Python", "JavaScript"], "LIVE"),
-    ("tr-kimlik", "Validates TCKN, VKN and TR IBAN. Cross-checked", "against python-stdnum on 600,000 numbers.",
-     ["Python", "JavaScript"], "LIVE"),
-    ("tr-is-gunu", "Business-day math that knows every Turkish", "public and religious holiday.",
-     ["Python", "JavaScript"], "LIVE"),
-    ("tr-metin", "Turkish-correct casing (ı/İ), slugs and", "alphabetical sorting.",
-     ["Python", "JavaScript"], "LIVE"),
-    ("doviz-cli", "Central Bank (TCMB) exchange rates in the terminal,", "plus a web demo that updates itself daily.",
-     ["Python", "GitHub Actions"], "LIVE"),
-    ("klasor-duzenle", "Sorts messy folders by file type. Preview first,", "never overwrites, one command to undo.",
-     ["Python", "CLI"], "LIVE"),
-    ("frc-drivetrain-core", "WPILib Java drivetrain baseline for FRC:", "kinematics and motor controller mapping.",
-     ["Java", "WPILib"], None),
+    ("tr-sayi-yazi", "Numbers and money to Turkish words.", "Python and JavaScript, always in sync.", ["Python", "JavaScript"]),
+    ("tr-kimlik", "Validates TCKN, VKN and TR IBAN.", "Cross-checked on 600,000 numbers.", ["Python", "JavaScript"]),
+    ("tr-is-gunu", "Business-day math for Türkiye.", "Knows every public and religious holiday.", ["Python", "JavaScript"]),
+    ("tr-metin", "Turkish-correct casing (ı/İ),", "slugs and alphabetical sorting.", ["Python", "JavaScript"]),
+    ("doviz-cli", "TCMB exchange rates in the terminal.", "The web demo refreshes itself daily.", ["Python", "GitHub Actions"]),
+    ("klasor-duzenle", "Sorts messy folders by file type.", "Preview first, one command to undo.", ["Python", "CLI"]),
 ]
 
 
-def card(name, line1, line2, tags, badge) -> str:
-    chips, x = [], 28
+def chips(tags, x, y, size=13) -> str:
+    out = []
     for t in tags:
-        w = 18 + len(t) * 7.6
-        chips.append(f'<rect x="{x}" y="132" width="{w:.0f}" height="24" rx="12" fill="{ACCENT}" fill-opacity=".08" '
-                     f'stroke="{LINE}"/><text class="m" x="{x + w / 2:.0f}" y="148" font-size="12" text-anchor="middle" '
-                     f'fill="{MUTED}">{escape(t)}</text>')
+        w = 20 + len(t) * size * .6
+        out.append(f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="26" rx="13" fill="{ACCENT}" fill-opacity=".08" '
+                   f'stroke="{LINE}"/><text class="m" x="{x + w / 2:.0f}" y="{y + 17}" font-size="{size}" '
+                   f'text-anchor="middle" fill="{MUTED}">{escape(t)}</text>')
         x += w + 8
-    badge_svg = ""
-    if badge:
-        col = ACCENT if badge == "LIVE" else WARN
-        badge_svg = (f'<circle class="dot" cx="{540 - len(badge) * 8.4 - 14}" cy="36" r="4" fill="{col}"/>'
-                     f'<text class="m" x="548" y="41" font-size="12" letter-spacing="2" text-anchor="end" '
-                     f'fill="{col}">{badge}</text>')
+    return "".join(out)
+
+
+def card(name, line1, line2, tags) -> str:
+    # At half README width the card shows ~0.7x, so body text is 18 units (~12.6px). Narrow: name only, large.
     css = """
-.dot { animation: dot 1.8s ease-in-out infinite; }
-@keyframes dot { 50% { opacity: .25; } }
-.edge { stroke-dasharray: 90 1400; animation: edge 7s linear infinite; }
-@keyframes edge { to { stroke-dashoffset: -1490; } }
+@media (max-width: 300px) { .detail { display: none; } .name { transform: scale(2.4); transform-origin: 28px 0; } }
 """
     body = f"""
 <rect x=".5" y=".5" width="575" height="179" rx="14" fill="{PANEL}" stroke="{LINE}"/>
-<rect class="edge" x=".5" y=".5" width="575" height="179" rx="14" fill="none" stroke="{ACCENT}" stroke-opacity=".7"/>
-<text class="s" x="28" y="44" font-size="22" font-weight="700" fill="{TEXT}">{escape(name)}</text>
-{badge_svg}
-<text class="s" x="28" y="84" font-size="15" fill="{MUTED}">{escape(line1)}</text>
-<text class="s" x="28" y="106" font-size="15" fill="{MUTED}">{escape(line2)}</text>
-{''.join(chips)}
+<text class="s name" x="28" y="46" font-size="26" font-weight="700" fill="{TEXT}">{escape(name)}</text>
+<g class="detail">
+<circle cx="497" cy="38" r="4" fill="{ACCENT}"/>
+<text class="m" x="548" y="43" font-size="13" letter-spacing="2" text-anchor="end" fill="{ACCENT}">LIVE</text>
+<text class="s" x="28" y="88" font-size="18" fill="{MUTED}">{escape(line1)}</text>
+<text class="s" x="28" y="114" font-size="18" fill="{MUTED}">{escape(line2)}</text>
+{chips(tags, 28, 134)}
+</g>
 """
     return svg(576, 180, body, css, f"{name}: {line1} {line2}")
 
 
-def divider(title: str) -> str:
-    css = """
-.run { stroke-dasharray: 40 900; animation: run 5s linear infinite; }
-@keyframes run { to { stroke-dashoffset: -940; } }
+def featured(name, tagline, desc, tags) -> str:
+    bars, n = [], 34
+    for i in range(n):
+        h = 18 + 70 * abs(((i * 7) % 11) / 10 - .5) * (1 - abs(i - n / 2) / n * 1.4)
+        bars.append(f'<rect class="bar" x="{700 + i * 13}" y="{120 - h / 2:.1f}" width="6" height="{h:.1f}" rx="3" '
+                    f'fill="{ACCENT}" style="animation-duration:{.9 + (i * 5 % 7) * .12:.2f}s;'
+                    f'animation-delay:-{(i * 3 % 10) * .1:.1f}s"/>')
+    css = f"""
+.bar {{ transform-box: fill-box; transform-origin: center; animation: talk 1s ease-in-out infinite alternate; }}
+@keyframes talk {{ from {{ transform: scaleY(.25); opacity: .45; }} to {{ transform: scaleY(1); opacity: 1; }} }}
+@media (max-width: 600px) {{ .viz, .more {{ display: none; }}
+  .txt {{ transform: scale(1.6); transform-origin: 56px 30px; }} }}
 """
     body = f"""
+<defs><clipPath id="c"><rect width="1200" height="240" rx="18"/></clipPath>
+<radialGradient id="glow" cx="78%" cy="50%" r="40%">
+  <stop offset="0" stop-color="{ACCENT}" stop-opacity=".14"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/>
+</radialGradient></defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="240" fill="{PANEL}"/>
+  <rect width="1200" height="240" fill="url(#glow)"/>
+  <rect x="0" y="0" width="6" height="240" fill="{WARN}"/>
+  <g class="txt">
+    <text class="m" x="56" y="60" font-size="14" letter-spacing="3" fill="{WARN}">FEATURED PROJECT</text>
+    <text class="s" x="54" y="112" font-size="48" font-weight="700" fill="{TEXT}" letter-spacing="-.5">{escape(name)}</text>
+    <text class="s" x="56" y="150" font-size="21" fill="{TEXT}">{escape(tagline)}</text>
+    <g class="more">
+      <text class="s" x="56" y="180" font-size="16" fill="{MUTED}">{escape(desc)}</text>
+      {chips(tags, 56, 196)}
+    </g>
+  </g>
+  <g class="viz">
+    {''.join(bars)}
+    <text class="m" x="917" y="204" font-size="13" letter-spacing="2" text-anchor="middle" fill="{MUTED}">WAKE WORD: “JARVIS”</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="1199" height="239" rx="18" fill="none" stroke="{LINE}"/>
+"""
+    return svg(1200, 240, body, css, f"{name}: {tagline} {desc}")
+
+
+def divider(title: str) -> str:
+    body = f"""
 <line x1="0" y1="30" x2="1200" y2="30" stroke="{LINE}"/>
-<line class="run" x1="0" y1="30" x2="1200" y2="30" stroke="{ACCENT}" stroke-width="2"/>
+<line x1="{600 - len(title) * 6.5 - 120}" y1="30" x2="{600 + len(title) * 6.5 + 120}" y2="30" stroke="{ACCENT}" stroke-opacity=".5"/>
 <rect x="{600 - len(title) * 6.5 - 24}" y="14" width="{len(title) * 13 + 48}" height="32" rx="16" fill="{BG}" stroke="{LINE}"/>
 <text class="m" x="600" y="35" font-size="14" letter-spacing="3" text-anchor="middle" fill="{ACCENT}">{escape(title)}</text>
 """
-    return svg(1200, 60, body, css, title)
+    return svg(1200, 60, body, "", title)
 
 
 def main() -> None:
     (OUT / "cards").mkdir(exist_ok=True)
-    files = {"header.svg": header(), "opwork.svg": opwork()}
+    files = {"header.svg": header(), "opwork.svg": opwork(), "featured.svg": featured(*FEATURED)}
     files.update({f"cards/{c[0]}.svg": card(*c) for c in CARDS})
     files.update({f"div-{s.lower().replace(' ', '-')}.svg": divider(s)
                   for s in ["NOW", "PROJECTS", "STACK", "ACTIVITY", "CONNECT"]})

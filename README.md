@@ -40,7 +40,7 @@
 - 🎓 **Education:** Information Technology Student at Avcılar MTAL
 - 🤖 **Robotics:** Software Developer for FRC 2027 Team BIOCORE
 - 💻 **Focus:** Backend Development, Discord/Automation Bots, WPILib Java & Low-Level C++ Research
-- 📦 **Featured Project:** `mios-backend` (Node.js, Express, MongoDB REST API)
+- 📦 **Featured Project:** [jarvis](https://github.com/westrox1337/jarvis) (Turkish voice assistant for Windows: Python, Gemini, Playwright)
 
 <br>
 
@@ -50,11 +50,11 @@
 |---|---|
 | [jarvis](https://github.com/westrox1337/jarvis) | Turkish voice assistant for Windows: wake word, Gemini tool calling, WhatsApp/Gmail/file automation with confirmation before risky actions |
 | [tr-sayi-yazi](https://github.com/westrox1337/tr-sayi-yazi) | Numbers and money amounts to Turkish words for invoices and cheques · [live demo](https://westrox1337.github.io/tr-sayi-yazi/) |
-| [tr-kimlik](https://github.com/westrox1337/tr-kimlik) | Validates Turkish ID numbers (TCKN), tax numbers (VKN) and TR IBANs |
-| [tr-is-gunu](https://github.com/westrox1337/tr-is-gunu) | Business-day calculator that knows Turkish public and religious holidays |
-| [tr-metin](https://github.com/westrox1337/tr-metin) | Correct Turkish upper/lower case (ı/İ), slugs and alphabetical sorting |
-| [doviz-cli](https://github.com/westrox1337/doviz-cli) | Exchange rates and conversion from the terminal using Central Bank (TCMB) data |
-| [klasor-duzenle](https://github.com/westrox1337/klasor-duzenle) | Sorts messy folders by file type with preview and undo |
+| [tr-kimlik](https://github.com/westrox1337/tr-kimlik) | Validates Turkish ID numbers (TCKN), tax numbers (VKN) and TR IBANs · [live demo](https://westrox1337.github.io/tr-kimlik/) |
+| [tr-is-gunu](https://github.com/westrox1337/tr-is-gunu) | Business-day calculator that knows Turkish public and religious holidays · [live demo](https://westrox1337.github.io/tr-is-gunu/) |
+| [tr-metin](https://github.com/westrox1337/tr-metin) | Correct Turkish upper/lower case (ı/İ), slugs and alphabetical sorting · [live demo](https://westrox1337.github.io/tr-metin/) |
+| [doviz-cli](https://github.com/westrox1337/doviz-cli) | Exchange rates and conversion from the terminal using Central Bank (TCMB) data · [live demo](https://westrox1337.github.io/doviz-cli/) |
+| [klasor-duzenle](https://github.com/westrox1337/klasor-duzenle) | Sorts messy folders by file type with preview and undo · [live demo](https://westrox1337.github.io/klasor-duzenle/) |
 | [frc-drivetrain-core](https://github.com/westrox1337/frc-drivetrain-core) | FRC WPILib Java drivetrain baseline |
 
 <br>

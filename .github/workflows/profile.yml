@@ -1,7 +1,7 @@
 name: profile
 on:
   schedule:
-    - cron: "0 3 * * *"   # daily refresh of stats and the contribution snake
+    - cron: "0 3 * * *"   # daily refresh of stats and recent commits
   push:
     branches: [main]
   workflow_dispatch:
@@ -18,16 +18,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: stats card
-        run: python .github/scripts/stats.py ${{ github.repository_owner }} dist/stats.svg
+      - name: stats and recent commits
+        run: python .github/scripts/stats.py ${{ github.repository_owner }} dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?palette=github-dark&color_snake=#4FD1FF&color_dots=#1C2733,#0E3A4A,#126A85,#1FA3C7,#4FD1FF
       - name: publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

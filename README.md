@@ -46,7 +46,7 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/westrox1337/westrox1337/output/stats.svg" width="100%" alt="GitHub stats">
-  <img src="https://raw.githubusercontent.com/westrox1337/westrox1337/output/snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+  <img src="https://raw.githubusercontent.com/westrox1337/westrox1337/output/recent.svg" width="100%" alt="Recent commits across my public repositories">
 </p>
 
 <img src="assets/div-connect.svg" width="100%" alt="Connect">
@@ -54,7 +54,6 @@
 <p align="center">
   Building something ambitious? I'm always up for talking about startups, automation and robots.<br><br>
   <a href="https://opwork.com.tr"><img src="https://img.shields.io/badge/opwork.com.tr-0B1118?style=for-the-badge&logo=googlechrome&logoColor=4FD1FF" alt="opwork.com.tr"></a>
-  <a href="https://www.linkedin.com/in/ahmet-melik-utlu-3107a5440"><img src="https://img.shields.io/badge/LinkedIn-0B1118?style=for-the-badge&logo=linkedin&logoColor=4FD1FF" alt="LinkedIn"></a>
   <a href="https://instagram.com/Ahmwet.sql"><img src="https://img.shields.io/badge/Instagram-0B1118?style=for-the-badge&logo=instagram&logoColor=4FD1FF" alt="Instagram"></a>
 </p>
 

@@ -1,70 +1,67 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&width=435&lines=Hey+There!+I'm+Ahmet+Melik;Welcome+to+my+Github+Profile!" alt="Typing SVG" />
-</div>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Ahmet Melik. Co-Founder & CTO @ OpWork. Building OpWork TraceX, shipping open-source tools for Türkiye, FRC 2027 Team BIOCORE.">
+</p>
 
-<br>
+<p align="center">
+  <a href="https://opwork.com.tr"><img src="https://img.shields.io/badge/OpWork-Co--Founder_%26_CTO-4FD1FF?style=for-the-badge&labelColor=0B1118" alt="OpWork: Co-Founder & CTO"></a>
+  <a href="https://www.linkedin.com/in/ahmet-melik-utlu-3107a5440"><img src="https://img.shields.io/badge/LinkedIn-Connect-4FD1FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1118" alt="LinkedIn"></a>
+  <a href="https://instagram.com/Ahmwet.sql"><img src="https://img.shields.io/badge/Instagram-@ahmwet.sql-4FD1FF?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B1118" alt="Instagram"></a>
+</p>
 
-<div align="center">
-  <a href="https://github.com/westrox1337">
-    <img src="https://github-readme-stats.vercel.app/api?username=westrox1337&show_icons=true&theme=dark&hide_border=true&title_color=fff&text_color=ccc&icon_color=4078c0&bg_color=0d1117&count_private=true" alt="GitHub Stats" width="400"/>
-  </a>
-  <a href="https://github.com/westrox1337">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=westrox1337&layout=donut&theme=dark&hide_border=true&title_color=fff&text_color=ccc&bg_color=0d1117&count_private=true&langs_count=6" alt="Top Languages" width="380"/>
-  </a>
-</div>
+<img src="assets/div-now.svg" width="100%" alt="Now">
 
-<br>
+<a href="https://opwork.com.tr"><img src="assets/opwork.svg" width="100%" alt="OpWork. Co-Founder & CTO. Catch regressions before they ship. opwork.com.tr"></a>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=westrox1337&theme=dark&hide_border=true&background=0D1117&stroke=00000000&ring=4078c0&fire=4078c0&currStreakNum=fff&sideNums=ccc&sideTitle=ccc" alt="Streak Stats"/>
-</div>
+**I build software that ships, and I start early.**
 
-<br>
+- 🚀 **Co-Founder & CTO of [OpWork](https://opwork.com.tr).** I lead the technology behind **TraceX**, an AI-assisted platform that compares a baseline and a candidate build and catches regressions before users ever see them.
+- 🤖 **Software developer for FRC 2027 Team BIOCORE.** Robot code in WPILib Java, where bugs show up as a robot driving into a wall.
+- 🎓 **IT student at Avcılar MTAL.** Running a startup's tech side while still in school.
+- 🧪 **Proof over promises.** My open-source tools are tested on every push, cross-checked against independent implementations, and most of them have a live demo you can try right now.
 
-<div align="center">
-  <h3>🛠️ Tech Stack & Tools</h3>
-  <p>
-    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  </p>
-</div>
+<img src="assets/div-projects.svg" width="100%" alt="Projects">
 
-<br>
+<p align="center">
+  <a href="https://github.com/westrox1337/jarvis"><img src="assets/cards/jarvis.svg" width="49%" alt="jarvis"></a>
+  <a href="https://github.com/westrox1337/tr-sayi-yazi"><img src="assets/cards/tr-sayi-yazi.svg" width="49%" alt="tr-sayi-yazi"></a>
+  <a href="https://github.com/westrox1337/tr-kimlik"><img src="assets/cards/tr-kimlik.svg" width="49%" alt="tr-kimlik"></a>
+  <a href="https://github.com/westrox1337/tr-is-gunu"><img src="assets/cards/tr-is-gunu.svg" width="49%" alt="tr-is-gunu"></a>
+  <a href="https://github.com/westrox1337/tr-metin"><img src="assets/cards/tr-metin.svg" width="49%" alt="tr-metin"></a>
+  <a href="https://github.com/westrox1337/doviz-cli"><img src="assets/cards/doviz-cli.svg" width="49%" alt="doviz-cli"></a>
+  <a href="https://github.com/westrox1337/klasor-duzenle"><img src="assets/cards/klasor-duzenle.svg" width="49%" alt="klasor-duzenle"></a>
+  <a href="https://github.com/westrox1337/frc-drivetrain-core"><img src="assets/cards/frc-drivetrain-core.svg" width="49%" alt="frc-drivetrain-core"></a>
+</p>
 
-### 🚀 About Me & Highlights
-- 🎓 **Education:** Information Technology Student at Avcılar MTAL
-- 🤖 **Robotics:** Software Developer for FRC 2027 Team BIOCORE
-- 💻 **Focus:** Backend Development, Discord/Automation Bots, WPILib Java & Low-Level C++ Research
-- 📦 **Featured Project:** [jarvis](https://github.com/westrox1337/jarvis) (Turkish voice assistant for Windows: Python, Gemini, Playwright)
+<p align="center">
+  <b>Try them live:</b>
+  <a href="https://westrox1337.github.io/tr-sayi-yazi/">tr-sayi-yazi</a> ·
+  <a href="https://westrox1337.github.io/tr-kimlik/">tr-kimlik</a> ·
+  <a href="https://westrox1337.github.io/tr-is-gunu/">tr-is-gunu</a> ·
+  <a href="https://westrox1337.github.io/tr-metin/">tr-metin</a> ·
+  <a href="https://westrox1337.github.io/doviz-cli/">doviz-cli</a> ·
+  <a href="https://westrox1337.github.io/klasor-duzenle/">klasor-duzenle</a>
+</p>
 
-<br>
+<img src="assets/div-stack.svg" width="100%" alt="Stack">
 
-### 🧰 Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,nodejs,express,mongodb,html,css,powershell,git,githubactions&perline=12" alt="Python, Java, C++, JavaScript, Node.js, Express, MongoDB, HTML, CSS, PowerShell, Git, GitHub Actions">
+</p>
 
-| Project | What it does |
-|---|---|
-| [jarvis](https://github.com/westrox1337/jarvis) | Turkish voice assistant for Windows: wake word, Gemini tool calling, WhatsApp/Gmail/file automation with confirmation before risky actions |
-| [tr-sayi-yazi](https://github.com/westrox1337/tr-sayi-yazi) | Numbers and money amounts to Turkish words for invoices and cheques · [live demo](https://westrox1337.github.io/tr-sayi-yazi/) |
-| [tr-kimlik](https://github.com/westrox1337/tr-kimlik) | Validates Turkish ID numbers (TCKN), tax numbers (VKN) and TR IBANs · [live demo](https://westrox1337.github.io/tr-kimlik/) |
-| [tr-is-gunu](https://github.com/westrox1337/tr-is-gunu) | Business-day calculator that knows Turkish public and religious holidays · [live demo](https://westrox1337.github.io/tr-is-gunu/) |
-| [tr-metin](https://github.com/westrox1337/tr-metin) | Correct Turkish upper/lower case (ı/İ), slugs and alphabetical sorting · [live demo](https://westrox1337.github.io/tr-metin/) |
-| [doviz-cli](https://github.com/westrox1337/doviz-cli) | Exchange rates and conversion from the terminal using Central Bank (TCMB) data · [live demo](https://westrox1337.github.io/doviz-cli/) |
-| [klasor-duzenle](https://github.com/westrox1337/klasor-duzenle) | Sorts messy folders by file type with preview and undo · [live demo](https://westrox1337.github.io/klasor-duzenle/) |
-| [frc-drivetrain-core](https://github.com/westrox1337/frc-drivetrain-core) | FRC WPILib Java drivetrain baseline |
+<img src="assets/div-activity.svg" width="100%" alt="Activity">
 
-<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/westrox1337/westrox1337/output/stats.svg" width="100%" alt="GitHub stats">
+  <img src="https://raw.githubusercontent.com/westrox1337/westrox1337/output/snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</p>
 
-<div align="center">
-  📫 <b>Connect with me:</b><br><br>
-  <a href="https://www.linkedin.com/in/ahmet-melik-utlu-3107a5440">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/Ahmwet.sql">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</div>
+<img src="assets/div-connect.svg" width="100%" alt="Connect">
+
+<p align="center">
+  Building something ambitious? I'm always up for talking about startups, automation and robots.<br><br>
+  <a href="https://opwork.com.tr"><img src="https://img.shields.io/badge/opwork.com.tr-0B1118?style=for-the-badge&logo=googlechrome&logoColor=4FD1FF" alt="opwork.com.tr"></a>
+  <a href="https://www.linkedin.com/in/ahmet-melik-utlu-3107a5440"><img src="https://img.shields.io/badge/LinkedIn-0B1118?style=for-the-badge&logo=linkedin&logoColor=4FD1FF" alt="LinkedIn"></a>
+  <a href="https://instagram.com/Ahmwet.sql"><img src="https://img.shields.io/badge/Instagram-0B1118?style=for-the-badge&logo=instagram&logoColor=4FD1FF" alt="Instagram"></a>
+</p>
+
+<!-- Visuals: assets/build.py · daily stats + snake: .github/workflows/profile.yml -->

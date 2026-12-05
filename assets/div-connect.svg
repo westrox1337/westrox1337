@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-label="CONNECT">
+<title>CONNECT</title>
+<style>
+.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.run { stroke-dasharray: 40 900; animation: run 5s linear infinite; }
+@keyframes run { to { stroke-dashoffset: -940; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<line x1="0" y1="30" x2="1200" y2="30" stroke="#1C2733"/>
+<line class="run" x1="0" y1="30" x2="1200" y2="30" stroke="#4FD1FF" stroke-width="2"/>
+<rect x="530.5" y="14" width="139" height="32" rx="16" fill="#070B10" stroke="#1C2733"/>
+<text class="m" x="600" y="35" font-size="14" letter-spacing="3" text-anchor="middle" fill="#4FD1FF">CONNECT</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="180" viewBox="0 0 576 180" role="img" aria-label="tr-sayi-yazi: Numbers and money to Turkish words for invoices and cheques. Python and JS stay in sync.">
+<title>tr-sayi-yazi: Numbers and money to Turkish words for invoices and cheques. Python and JS stay in sync.</title>
+<style>
+.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.dot { animation: dot 1.8s ease-in-out infinite; }
+@keyframes dot { 50% { opacity: .25; } }
+.edge { stroke-dasharray: 90 1400; animation: edge 7s linear infinite; }
+@keyframes edge { to { stroke-dashoffset: -1490; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<rect x=".5" y=".5" width="575" height="179" rx="14" fill="#0B1118" stroke="#1C2733"/>
+<rect class="edge" x=".5" y=".5" width="575" height="179" rx="14" fill="none" stroke="#4FD1FF" stroke-opacity=".7"/>
+<text class="s" x="28" y="44" font-size="22" font-weight="700" fill="#E8EEF4">tr-sayi-yazi</text>
+<circle class="dot" cx="492.4" cy="36" r="4" fill="#4FD1FF"/><text class="m" x="548" y="41" font-size="12" letter-spacing="2" text-anchor="end" fill="#4FD1FF">LIVE</text>
+<text class="s" x="28" y="84" font-size="15" fill="#8A9BAD">Numbers and money to Turkish words for invoices</text>
+<text class="s" x="28" y="106" font-size="15" fill="#8A9BAD">and cheques. Python and JS stay in sync.</text>
+<rect x="28" y="132" width="64" height="24" rx="12" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="60" y="148" font-size="12" text-anchor="middle" fill="#8A9BAD">Python</text><rect x="99.6" y="132" width="94" height="24" rx="12" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="147" y="148" font-size="12" text-anchor="middle" fill="#8A9BAD">JavaScript</text>
+
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Ahmet Melik, Co-Founder and CTO at OpWork">
+<title>Ahmet Melik, Co-Founder and CTO at OpWork</title>
+<style>
+.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.grid { animation: drift 14s linear infinite; }
+@keyframes drift { to { transform: translate(-48px, -48px); } }
+.up { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+.d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .55s; } .d4 { animation-delay: .8s; }
+@keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.rot { opacity: 0; animation: rot 12s infinite; }
+.r1 { animation-delay: 4s; } .r2 { animation-delay: 8s; }
+@keyframes rot { 0% { opacity: 0; transform: translateY(8px); } 4%, 30% { opacity: 1; transform: none; }
+                  34%, 100% { opacity: 0; transform: translateY(-8px); } }
+[class^="spin"], .sweep { transform-box: fill-box; transform-origin: center; }
+.spin1 { animation: spin 40s linear infinite; } .spin2 { animation: spin 18s linear infinite reverse; }
+.spin3 { animation: spin 60s linear infinite; } .spin4 { animation: spin 9s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.core { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes pulse { 50% { opacity: .55; transform: scale(.82); } }
+.sweep { animation: spin 6s linear infinite; }
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<defs>
+  <pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#4FD1FF" stroke-opacity=".07"/>
+  </pattern>
+  <radialGradient id="glow" cx="78%" cy="50%" r="45%">
+    <stop offset="0" stop-color="#4FD1FF" stop-opacity=".16"/><stop offset="1" stop-color="#4FD1FF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4FD1FF" stop-opacity="0"/><stop offset="1" stop-color="#4FD1FF" stop-opacity=".45"/>
+  </linearGradient>
+  <clipPath id="c"><rect width="1200" height="380" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="380" fill="#070B10"/>
+  <rect class="grid" width="1300" height="480" fill="url(#g)"/>
+  <rect width="1200" height="380" fill="url(#glow)"/>
+  <g transform="translate(930 190)">
+    <line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(0)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(15)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(30)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(45)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(60)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(75)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(90)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(105)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(120)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(135)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(150)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(165)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(180)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(195)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(210)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(225)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(240)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(255)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(270)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(285)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(300)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(315)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(330)"/><line x1="0" y1="-168" x2="0" y2="-158" stroke="#4FD1FF" stroke-opacity=".5" transform="rotate(345)"/><circle cx="0" cy="0" r="150" fill="none" stroke="#4FD1FF" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="2 6" class="spin1"/><circle cx="0" cy="0" r="122" fill="none" stroke="#4FD1FF" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="60 18 8 18" class="spin2"/><circle cx="0" cy="0" r="96" fill="none" stroke="#4FD1FF" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1 4" class="spin3"/><circle cx="0" cy="0" r="74" fill="none" stroke="#4FD1FF" stroke-opacity="0.8" stroke-width="3" stroke-dasharray="110 40 20 40" class="spin4"/><circle cx="0" cy="0" r="48" fill="none" stroke="#4FD1FF" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4" class="spin1"/>
+    <g class="sweep"><circle r="150" fill="none"/>
+      <path d="M0 0 L0 -150 A150 150 0 0 1 106 -106 Z" fill="url(#beam)" opacity=".5"/></g>
+    <circle class="core" cx="0" cy="0" r="16" fill="#4FD1FF"/>
+    <circle cx="0" cy="0" r="7" fill="#fff"/>
+  </g>
+  <text class="m up" x="64" y="92" font-size="15" letter-spacing="3" fill="#4FD1FF">WESTROX1337 · ISTANBUL, TR</text>
+  <text class="s up d1" x="60" y="168" font-size="72" font-weight="700" fill="#E8EEF4" letter-spacing="-1.5">Ahmet Melik</text>
+  <text class="s up d2" x="64" y="224" font-size="28" font-weight="600" fill="#E8EEF4">Co-Founder &amp; CTO
+    <tspan fill="#4FD1FF">@ OpWork</tspan></text>
+  <g class="up d3"><text class="m rot r0" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>building OpWork TraceX: regressions caught before release</text><text class="m rot r1" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>shipping open-source tools for Türkiye, with live demos</text><text class="m rot r2" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>FRC 2027 · Team BIOCORE · robot software</text></g>
+  <rect class="cursor" x="64" y="322" width="11" height="3" fill="#4FD1FF"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="#1C2733"/>
+
+</svg>

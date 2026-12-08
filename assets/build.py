@@ -146,6 +146,12 @@ CARDS = [
     ("tr-metin", "Turkish-correct casing (ı/İ),", "slugs and alphabetical sorting.", ["Python", "JavaScript"]),
     ("doviz-cli", "TCMB exchange rates in the terminal.", "The web demo refreshes itself daily.", ["Python", "GitHub Actions"]),
     ("klasor-duzenle", "Sorts messy folders by file type.", "Preview first, one command to undo.", ["Python", "CLI"]),
+    ("tr-plaka", "Validates and formats Turkish plates.", "Knows diplomatic and other reserved series.", ["Python", "JavaScript"]),
+    ("tr-adres", "81 provinces, 973 districts, 72,434 areas.", "Fixes messy input like \u201cAvcilar ist\u201d.", ["Python", "JavaScript"]),
+    ("tr-vergi-hesap", "Gross-to-net pay, severance, VAT and", "withholding tax for 2025 and 2026.", ["Python", "JavaScript"]),
+    ("efatura-okuyucu", "Reads e-Fatura and e-Ar\u015fiv XML invoices.", "Exports JSON, CSV and a printable page.", ["Python", "JavaScript"]),
+    ("deprem-cli", "Recent Turkish earthquakes in the terminal.", "Filters, watch mode and desktop alerts.", ["Python", "CLI"], False),
+    ("kap-takip", "Follows KAP disclosures for chosen stocks.", "Sends new ones to Telegram or Discord.", ["Python", "CLI"], False),
 ]
 
 
@@ -160,17 +166,21 @@ def chips(tags, x, y, size=13) -> str:
     return "".join(out)
 
 
-def card(name, line1, line2, tags) -> str:
+def card(name, line1, line2, tags, live=True) -> str:
     # At half README width the card shows ~0.7x, so body text is 18 units (~12.6px). Narrow: name only, large.
     css = """
 @media (max-width: 300px) { .detail { display: none; } .name { transform: scale(2.4); transform-origin: 28px 0; } }
 """
+    # LIVE: a browser demo exists. TERMINAL: command-line tool without a browser demo (hollow ring, muted).
+    badge = (f'<circle cx="497" cy="38" r="4" fill="{ACCENT}"/>\n'
+             f'<text class="m" x="548" y="43" font-size="13" letter-spacing="2" text-anchor="end" fill="{ACCENT}">LIVE</text>' if live else
+             f'<circle cx="452" cy="38" r="3.5" fill="none" stroke="{MUTED}"/>\n'
+             f'<text class="m" x="548" y="43" font-size="13" letter-spacing="2" text-anchor="end" fill="{MUTED}">TERMINAL</text>')
     body = f"""
 <rect x=".5" y=".5" width="575" height="179" rx="14" fill="{PANEL}" stroke="{LINE}"/>
 <text class="s name" x="28" y="46" font-size="26" font-weight="700" fill="{TEXT}">{escape(name)}</text>
 <g class="detail">
-<circle cx="497" cy="38" r="4" fill="{ACCENT}"/>
-<text class="m" x="548" y="43" font-size="13" letter-spacing="2" text-anchor="end" fill="{ACCENT}">LIVE</text>
+{badge}
 <text class="s" x="28" y="88" font-size="18" fill="{MUTED}">{escape(line1)}</text>
 <text class="s" x="28" y="114" font-size="18" fill="{MUTED}">{escape(line2)}</text>
 {chips(tags, 28, 134)}

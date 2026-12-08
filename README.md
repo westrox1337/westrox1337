@@ -24,6 +24,12 @@
   <a href="https://github.com/westrox1337/tr-metin"><img src="assets/cards/tr-metin.svg" width="49%" alt="tr-metin"></a>
   <a href="https://github.com/westrox1337/doviz-cli"><img src="assets/cards/doviz-cli.svg" width="49%" alt="doviz-cli"></a>
   <a href="https://github.com/westrox1337/klasor-duzenle"><img src="assets/cards/klasor-duzenle.svg" width="49%" alt="klasor-duzenle"></a>
+  <a href="https://github.com/westrox1337/tr-plaka"><img src="assets/cards/tr-plaka.svg" width="49%" alt="tr-plaka"></a>
+  <a href="https://github.com/westrox1337/tr-adres"><img src="assets/cards/tr-adres.svg" width="49%" alt="tr-adres"></a>
+  <a href="https://github.com/westrox1337/tr-vergi-hesap"><img src="assets/cards/tr-vergi-hesap.svg" width="49%" alt="tr-vergi-hesap"></a>
+  <a href="https://github.com/westrox1337/efatura-okuyucu"><img src="assets/cards/efatura-okuyucu.svg" width="49%" alt="efatura-okuyucu"></a>
+  <a href="https://github.com/westrox1337/deprem-cli"><img src="assets/cards/deprem-cli.svg" width="49%" alt="deprem-cli"></a>
+  <a href="https://github.com/westrox1337/kap-takip"><img src="assets/cards/kap-takip.svg" width="49%" alt="kap-takip"></a>
 </p>
 
 <p align="center">
@@ -33,7 +39,11 @@
   <a href="https://westrox1337.github.io/tr-is-gunu/">tr-is-gunu</a> ·
   <a href="https://westrox1337.github.io/tr-metin/">tr-metin</a> ·
   <a href="https://westrox1337.github.io/doviz-cli/">doviz-cli</a> ·
-  <a href="https://westrox1337.github.io/klasor-duzenle/">klasor-duzenle</a>
+  <a href="https://westrox1337.github.io/klasor-duzenle/">klasor-duzenle</a> ·
+  <a href="https://westrox1337.github.io/tr-plaka/">tr-plaka</a> ·
+  <a href="https://westrox1337.github.io/tr-adres/">tr-adres</a> ·
+  <a href="https://westrox1337.github.io/tr-vergi-hesap/">tr-vergi-hesap</a> ·
+  <a href="https://westrox1337.github.io/efatura-okuyucu/">efatura-okuyucu</a>
 </p>
 
 <img src="assets/div-stack.svg" width="100%" alt="Stack">

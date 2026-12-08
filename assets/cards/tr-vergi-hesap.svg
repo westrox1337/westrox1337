@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="180" viewBox="0 0 576 180" role="img" aria-label="tr-vergi-hesap: Gross-to-net pay, severance, VAT and withholding tax for 2025 and 2026.">
+<title>tr-vergi-hesap: Gross-to-net pay, severance, VAT and withholding tax for 2025 and 2026.</title>
+<style>
+.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+@media (max-width: 300px) { .detail { display: none; } .name { transform: scale(2.4); transform-origin: 28px 0; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .up, .r0 { opacity: 1 !important; } }
+</style>
+
+<rect x=".5" y=".5" width="575" height="179" rx="14" fill="#0B1118" stroke="#1C2733"/>
+<text class="s name" x="28" y="46" font-size="26" font-weight="700" fill="#E8EEF4">tr-vergi-hesap</text>
+<g class="detail">
+<circle cx="497" cy="38" r="4" fill="#4FD1FF"/>
+<text class="m" x="548" y="43" font-size="13" letter-spacing="2" text-anchor="end" fill="#4FD1FF">LIVE</text>
+<text class="s" x="28" y="88" font-size="18" fill="#8A9BAD">Gross-to-net pay, severance, VAT and</text>
+<text class="s" x="28" y="114" font-size="18" fill="#8A9BAD">withholding tax for 2025 and 2026.</text>
+<rect x="28" y="134" width="67" height="26" rx="13" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="61" y="151" font-size="13" text-anchor="middle" fill="#8A9BAD">Python</text><rect x="103" y="134" width="98" height="26" rx="13" fill="#4FD1FF" fill-opacity=".08" stroke="#1C2733"/><text class="m" x="152" y="151" font-size="13" text-anchor="middle" fill="#8A9BAD">JavaScript</text>
+</g>
+
+</svg>

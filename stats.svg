@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="GitHub stats: 18 public repos, 10 live demos, 16/16 ci passing, 190 contributions · 1y">
+<title>GitHub stats: 18 public repos, 10 live demos, 16/16 ci passing, 190 contributions · 1y</title>
+<style>
+.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.up { opacity: 0; animation: up .8s cubic-bezier(.2,.7,.2,1) forwards; }
+@keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.grow { transform-box: view-box; transform-origin: 48px 0; animation: grow 1.4s .4s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes grow { from { transform: scaleX(0); } }
+@media (max-width: 600px) { .langs { display: none; } .met { transform-origin: 0 0; } .met .m { font-size: 22px; } .k0 { transform: translate(-19px, -65px) scale(1.4); } .k1 { transform: translate(181px, -65px) scale(1.4); } .k2 { transform: translate(-803px, 41px) scale(1.4); } .k3 { transform: translate(-603px, 41px) scale(1.4); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .up, .r0 { opacity: 1 !important; } }
+</style>
+
+<defs><clipPath id="c"><rect width="1200" height="236" rx="18"/></clipPath>
+<clipPath id="bar"><rect x="48" y="160" width="1104" height="10" rx="5"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="236" fill="#0B1118"/>
+<g class="met k0"><g class="up" style="animation-delay:0.00s"><text class="s" x="48" y="92" font-size="46" font-weight="700" fill="#E8EEF4">18</text><text class="m" x="50" y="120" font-size="12" letter-spacing="2" fill="#8A9BAD">PUBLIC REPOS</text></g></g><g class="met k1"><g class="up" style="animation-delay:0.12s"><text class="s" x="328" y="92" font-size="46" font-weight="700" fill="#E8EEF4">10</text><text class="m" x="330" y="120" font-size="12" letter-spacing="2" fill="#8A9BAD">LIVE DEMOS</text></g></g><g class="met k2"><g class="up" style="animation-delay:0.24s"><text class="s" x="608" y="92" font-size="46" font-weight="700" fill="#E8EEF4">16/16</text><text class="m" x="610" y="120" font-size="12" letter-spacing="2" fill="#8A9BAD">CI PASSING</text></g></g><g class="met k3"><g class="up" style="animation-delay:0.36s"><text class="s" x="888" y="92" font-size="46" font-weight="700" fill="#E8EEF4">190</text><text class="m" x="890" y="120" font-size="12" letter-spacing="2" fill="#8A9BAD">CONTRIBUTIONS · 1Y</text></g></g>
+<g class="langs"><rect x="48" y="160" width="1104" height="10" rx="5" fill="#1C2733"/>
+<g clip-path="url(#bar)"><rect class="grow" x="48.0" y="160" width="1018.2" height="10" fill="#3572A5"/><rect class="grow" x="1066.2" y="160" width="69.0" height="10" fill="#e34c26"/><rect class="grow" x="1135.2" y="160" width="7.2" height="10" fill="#8091AA"/><rect class="grow" x="1142.3" y="160" width="4.7" height="10" fill="#f34b7d"/><rect class="grow" x="1147.1" y="160" width="2.3" height="10" fill="#f1e05a"/><rect class="grow" x="1149.3" y="160" width="2.0" height="10" fill="#b07219"/></g>
+<circle cx="53" cy="199" r="5" fill="#3572A5"/><text class="m" x="64" y="204" font-size="13" fill="#8A9BAD">Python 92%</text><circle cx="163" cy="199" r="5" fill="#e34c26"/><text class="m" x="174" y="204" font-size="13" fill="#8A9BAD">HTML 6%</text><circle cx="249" cy="199" r="5" fill="#8091AA"/><text class="m" x="260" y="204" font-size="13" fill="#8A9BAD">PowerShell &lt;1%</text><circle cx="391" cy="199" r="5" fill="#f34b7d"/><text class="m" x="402" y="204" font-size="13" fill="#8A9BAD">C++ &lt;1%</text><circle cx="477" cy="199" r="5" fill="#f1e05a"/><text class="m" x="488" y="204" font-size="13" fill="#8A9BAD">JavaScript &lt;1%</text><circle cx="619" cy="199" r="5" fill="#b07219"/><text class="m" x="630" y="204" font-size="13" fill="#8A9BAD">Java &lt;1%</text></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="235" rx="18" fill="none" stroke="#1C2733"/>
+<rect x="0" y="0" width="6" height="236" rx="3" fill="#4FD1FF"/>
+
+</svg>

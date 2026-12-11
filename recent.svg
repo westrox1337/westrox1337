@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-label="Recent commits: efatura-okuyucu: feat: canlı web demosu (docs/): tarayıcıda XML oku, JSON/CSV indir, y…; tr-vergi-hesap: feat: canlı web demosu (docs/), JS karşılığı ve veri tablosu Python i…; tr-adres: feat: canlı web demosu (docs/), JS karşılığı Python ile aynı sonucu v…; efatura-okuyucu: ci: Python 3.9 için ubuntu-24.04; kap-takip: ci: Python 3.9 için ubuntu-24.04">
+<title>Recent commits: efatura-okuyucu: feat: canlı web demosu (docs/): tarayıcıda XML oku, JSON/CSV indir, y…; tr-vergi-hesap: feat: canlı web demosu (docs/), JS karşılığı ve veri tablosu Python i…; tr-adres: feat: canlı web demosu (docs/), JS karşılığı Python ile aynı sonucu v…; efatura-okuyucu: ci: Python 3.9 için ubuntu-24.04; kap-takip: ci: Python 3.9 için ubuntu-24.04</title>
+<style>
+.s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.nw { display: none; }
+@media (max-width: 600px) { .wd { display: none; } .nw { display: inline; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .up, .r0 { opacity: 1 !important; } }
+</style>
+
+<defs><clipPath id="c"><rect width="1200" height="296" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="296" fill="#0B1118"/>
+<g class="wd"><text class="m" x="48" y="48" font-size="13" letter-spacing="3" fill="#8A9BAD">RECENT COMMITS</text>
+<g><text class="m" x="48" y="92" font-size="15" fill="#4FD1FF">efatura-okuyucu</text><text class="s" x="300" y="92" font-size="17" fill="#E8EEF4">feat: canlı web demosu (docs/): tarayıcıda XML oku, JSON/CS…</text><text class="m date" x="1152" y="92" font-size="13" text-anchor="end" fill="#8A9BAD">08 Dec</text></g><g><text class="m" x="48" y="136" font-size="15" fill="#4FD1FF">tr-vergi-hesap</text><text class="s" x="300" y="136" font-size="17" fill="#E8EEF4">feat: canlı web demosu (docs/), JS karşılığı ve veri tablos…</text><text class="m date" x="1152" y="136" font-size="13" text-anchor="end" fill="#8A9BAD">08 Dec</text></g><g><text class="m" x="48" y="180" font-size="15" fill="#4FD1FF">tr-adres</text><text class="s" x="300" y="180" font-size="17" fill="#E8EEF4">feat: canlı web demosu (docs/), JS karşılığı Python ile ayn…</text><text class="m date" x="1152" y="180" font-size="13" text-anchor="end" fill="#8A9BAD">08 Dec</text></g><g><text class="m" x="48" y="224" font-size="15" fill="#4FD1FF">efatura-okuyucu</text><text class="s" x="300" y="224" font-size="17" fill="#E8EEF4">ci: Python 3.9 için ubuntu-24.04</text><text class="m date" x="1152" y="224" font-size="13" text-anchor="end" fill="#8A9BAD">08 Dec</text></g><g><text class="m" x="48" y="268" font-size="15" fill="#4FD1FF">kap-takip</text><text class="s" x="300" y="268" font-size="17" fill="#E8EEF4">ci: Python 3.9 için ubuntu-24.04</text><text class="m date" x="1152" y="268" font-size="13" text-anchor="end" fill="#8A9BAD">08 Dec</text></g></g>
+<g class="nw"><text class="m" x="48" y="56" font-size="28" letter-spacing="4" fill="#8A9BAD">RECENT COMMITS</text>
+<text class="m" x="48" y="122" font-size="32" fill="#4FD1FF">efatura-okuyucu</text><text class="s" x="48" y="170" font-size="40" fill="#E8EEF4">feat: canlı web demosu (docs/): tarayıcıda XM…</text><text class="m" x="48" y="240" font-size="32" fill="#4FD1FF">tr-vergi-hesap</text><text class="s" x="48" y="288" font-size="40" fill="#E8EEF4">feat: canlı web demosu (docs/), JS karşılığı…</text></g></g>
+<rect x=".5" y=".5" width="1199" height="295" rx="18" fill="none" stroke="#1C2733"/>
+
+</svg>

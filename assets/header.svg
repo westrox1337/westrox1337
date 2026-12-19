@@ -50,7 +50,7 @@
   <text class="s up d1" x="60" y="168" font-size="72" font-weight="700" fill="#E8EEF4" letter-spacing="-1.5">Ahmet Melik</text>
   <text class="s up d2" x="64" y="224" font-size="28" font-weight="600" fill="#E8EEF4">Co-Founder &amp; CTO
     <tspan fill="#4FD1FF">@ OpWork</tspan></text>
-  <g class="up d3 line"><text class="m rot r0" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>building OpWork TraceX: regressions caught before release</text><text class="m rot r1" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>shipping open-source tools for Türkiye, with live demos</text><text class="m rot r2" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>FRC 2027 · Team BIOCORE · robot software</text></g></g>
+  <g class="up d3 line"><text class="m rot r0" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>building OpWork PatcherX: regressions caught before release</text><text class="m rot r1" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>shipping open-source tools for Türkiye, with live demos</text><text class="m rot r2" x="64" y="300" font-size="19" fill="#8A9BAD"><tspan fill="#4FD1FF">&gt; </tspan>FRC 2027 · Team BIOCORE · robot software</text></g></g>
   <rect class="cursor" x="64" y="322" width="11" height="3" fill="#4FD1FF"/>
 </g>
 <rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="#1C2733"/>

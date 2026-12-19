@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ahmet Melik. Co-Founder & CTO @ OpWork. Building OpWork TraceX, shipping open-source tools for Türkiye, FRC 2027 Team BIOCORE.">
+  <img src="assets/header.svg" width="100%" alt="Ahmet Melik. Co-Founder & CTO @ OpWork. Building OpWork PatcherX, shipping open-source tools for Türkiye, FRC 2027 Team BIOCORE.">
 </p>
 
 <img src="assets/div-now.svg" width="100%" alt="Now">
@@ -8,7 +8,7 @@
 
 **I build software that ships, and I start early.**
 
-- **Co-Founder & CTO of [OpWork](https://opwork.com.tr).** I lead the technology behind **TraceX**, an AI-assisted platform that compares a baseline and a candidate build and catches regressions before users ever see them.
+- **Co-Founder & CTO of [OpWork](https://opwork.com.tr).** I lead the technology behind **PatcherX**, an AI-assisted platform that compares a baseline and a candidate build and catches regressions before users ever see them.
 - **Software developer for FRC 2027 Team BIOCORE.** Robot code in WPILib Java ([frc-drivetrain-core](https://github.com/westrox1337/frc-drivetrain-core)), where bugs show up as a robot driving into a wall.
 - **IT student at Avcılar MTAL.** Running a startup's tech side while still in school.
 - **Proof over promises.** My open-source tools are tested on every push, cross-checked against independent implementations, and most of them have a live demo you can try right now.

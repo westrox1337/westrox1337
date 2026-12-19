@@ -21,7 +21,7 @@ def svg(w: int, h: int, body: str, css: str, label: str) -> str:
 
 
 def header() -> str:
-    lines = ["building OpWork TraceX: regressions caught before release",
+    lines = ["building OpWork PatcherX: regressions caught before release",
              "shipping open-source tools for Türkiye, with live demos",
              "FRC 2027 · Team BIOCORE · robot software"]
     rotating = "".join(
@@ -122,7 +122,7 @@ def opwork() -> str:
   <g class="txt"><text class="m" x="56" y="62" font-size="14" letter-spacing="3" fill="{ACCENT}">CO-FOUNDER &amp; CTO</text>
   <text class="s" x="54" y="112" font-size="44" font-weight="700" fill="{TEXT}" letter-spacing="-.5">OpWork</text>
   <text class="s" x="56" y="152" font-size="21" fill="{TEXT}">Catch regressions before they ship.</text>
-  <g class="more"><text class="s" x="56" y="184" font-size="15" fill="{MUTED}">TraceX runs the same checks on a baseline and a candidate build,</text>
+  <g class="more"><text class="s" x="56" y="184" font-size="15" fill="{MUTED}">PatcherX runs the same checks on a baseline and a candidate build,</text>
   <text class="s" x="56" y="205" font-size="15" fill="{MUTED}">lists every regression and lets AI explain it from saved evidence.</text>
   <text class="m" x="56" y="236" font-size="15" fill="{ACCENT}">opwork.com.tr →</text></g></g>
   <g class="viz">{''.join(cells)}
